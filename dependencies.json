@@ -1,0 +1,5 @@
+{
+  "TGTP": { "version": "1.2.1", "sha256": "5319d16677853293ae0a12cfb617f1ba846fe8dae27b8fa134af65c6d7a319e2" },
+  "DPMP": { "version": "1.1.1", "sha256": "f9677ed4468e4030f38483fbb9430b8a5bb88cd0c95a3f453a161fbb2d45f713" },
+  "UFTP": { "version": "1.1.1", "sha256": "5964623aa4908bd8eedf6ff85fbf529c03935703dd76890e3319941fe57e9ccc" }
+}

@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+.vs/
+.idea/
+TestResults/
+work/
+dist/
+artifacts/
+__pycache__/
+
+# Built from the meshes of the game: shipped in the release archive, never committed
+*.nif
+*.dds
