@@ -1,0 +1,1 @@
+See what is missing on the Thieves Guild shelves, at the altar of Bromjunaar and in the Underforge. Examine a glass cast for a hint. Each cast disappears when the real item takes its place. One light plugin, optional SkyUI menu, no SKSE required.

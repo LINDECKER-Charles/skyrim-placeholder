@@ -1,0 +1,1 @@
+Skyrim Placeholders 1.0.0. All three collections in one light plugin. Disable the standalone mods and use a save that has never loaded them. SkyUI is optional.
