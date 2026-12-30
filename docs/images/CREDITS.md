@@ -32,10 +32,10 @@ credits and describe how each room was rendered.
 * [Thieves Guild Trophy Placeholders](https://github.com/LINDECKER-Charles/skyrim-thief-guilde-placeholder/blob/4b67630c904db486d46db4a9e98062fe21785b15/docs/images/CREDITS.md)
   supplies `shelves-missing.jpg`, `shelves-progress.jpg`, `shelves-full.jpg`, `left-shelf.jpg`, `right-shelf.jpg`,
   `bust-and-crown.jpg` and the Queen Bee Statue message in `hint.jpg`.
-* [Dragon Priest Mask Placeholders](https://github.com/LINDECKER-Charles/skyrim-labyrinthian-placeholder/blob/4165fe48a7096ddcd27895e9b65a771cfe542bcd/docs/images/CREDITS.md)
+* [Dragon Priest Mask Placeholders](https://github.com/LINDECKER-Charles/skyrim-labyrinthian-placeholder/blob/bc8968b4deb4bc15c433107393e7646a5869519f/docs/images/CREDITS.md)
   supplies `altar-missing.jpg`, `altar-progress.jpg`, `altar-full.jpg`, `whose.jpg` and Volsung's message in
   `mask-hint.jpg`. The guide in `whose.jpg` shows all nine glass masks together so each can be labelled.
   In the game the first eight masks must be in place before the altar opens.
-* [Underforge Totem Placeholders](https://github.com/LINDECKER-Charles/skyrim-underforge-placeholder/blob/f21dd434e0e6ebeb537120641bafc28ae1d7f976/docs/images/CREDITS.md)
+* [Underforge Totem Placeholders](https://github.com/LINDECKER-Charles/skyrim-underforge-placeholder/blob/6cce7a8a219f913e647b7448374c9d77c685534d/docs/images/CREDITS.md)
   supplies `totems-missing.jpg`, `totems-progress.jpg`, `totems-found.jpg`, `underforge.jpg`,
   `receptacle.jpg` and the Totem of Brotherhood message in `totem-hint.jpg`.
